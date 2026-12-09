@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0-rc.9",
-  "url": "https://registry.npmjs.org/cf/-/cf-1.0.0-rc.9.tgz",
-  "hash": "sha512-IyCW2ezB2h0irwhRc8KRBj/c6JSYyjgnTdVisgJwi9P8kzLMyG03u7Paft45+3cloxrjGOJeAfT/YH9N+7rMgQ==",
-  "npmDepsHash": "sha256-/NwyEPtNIK2toGoaUGJtigbj4bgQ6ZL0sUnjMnVlWZw="
+  "version": "1.0.0",
+  "url": "https://registry.npmjs.org/cf/-/cf-1.0.0.tgz",
+  "hash": "sha512-sTyJsNgozO6yHI7l5U1pNdshUXbiHB/bsY7RgPp2Nxx5d3tAkKkyV25+Ql5bXIRw30y5ucX1UY+Sy5qCihmyFg==",
+  "npmDepsHash": "sha256-ifcu6tlL/n9e45WQcK1uH72zd5+xfAchpayeW0q3blA="
 }
